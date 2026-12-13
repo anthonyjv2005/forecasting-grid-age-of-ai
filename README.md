@@ -15,3 +15,8 @@ This project forecasts next-day electricity demand for CAISO (California) and ER
 
 ## Main Finding
 The CAISO boosting model had a 4.27% MAPE on the locked test, while the ERCOT linear model had a 6.21% MAPE. Both models performed worse during high-demand summer hours, so they should be used as a planning baseline rather than a replacement for operator forecasts. 
+
+## Data
+To run "Reproduce Main Results Table", download the EIA Form 930 Balance CSV files for 2020–2025 and place them in a folder named "data" next to the notebook
+
+The data is available from the U.S. Energy Information Administration's Hourly Electric Grid Monitor. 
